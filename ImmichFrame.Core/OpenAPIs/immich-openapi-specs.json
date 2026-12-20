@@ -19795,7 +19795,8 @@
                 "state": "Updated",
                 "description": "An empty string is returned instead of null for backwards compatibility; null will be returned in v4."
               }
-            ]
+            ],
+            "nullable": true
           },
           "endDate": {
             "description": "UTC representation of (local) end date (latest asset)",
@@ -25121,7 +25122,8 @@
           },
           "name": {
             "description": "User name",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "profileChangedAt": {
             "description": "Profile change date",
@@ -25130,7 +25132,8 @@
           },
           "profileImagePath": {
             "description": "Profile image path",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "role": {
             "$ref": "#/components/schemas/PersonUserRole",
@@ -25419,7 +25422,8 @@
             "type": "string"
           },
           "name": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "role": {
             "$ref": "#/components/schemas/PersonUserRole"
@@ -25488,7 +25492,8 @@
           },
           "name": {
             "description": "Person name",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "otherPeople": {
             "items": {
@@ -25512,7 +25517,8 @@
           },
           "thumbnailPath": {
             "description": "Thumbnail path",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "updatedAt": {
             "description": "Last update date",
@@ -27265,11 +27271,9 @@
         },
         "required": [
           "count",
-          "facets",
           "items",
           "nextCursor",
-          "nextPage",
-          "total"
+          "nextPage"
         ],
         "type": "object"
       },
@@ -27589,7 +27593,6 @@
           }
         },
         "required": [
-          "albums",
           "assets"
         ],
         "type": "object"
@@ -33572,7 +33575,8 @@
           },
           "name": {
             "description": "User name",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "profileChangedAt": {
             "description": "Profile change date",
@@ -33581,7 +33585,8 @@
           },
           "profileImagePath": {
             "description": "Profile image path",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           }
         },
         "required": [
